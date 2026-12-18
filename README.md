@@ -67,6 +67,11 @@ gtkwave round_robin_arbiter.vcd
 - A grant is never asserted for an inactive requester.
 - With all four requesters continuously active, grants rotate in the order 0, 1, 2, 3, then repeat.
 
-## Important note
+## Verification Status
 
-The RTL and testbench are provided as a starter project. Run the simulation in your own environment and confirm the PASS message and waveform before describing the project as simulation-verified on GitHub.
+- Successfully compiled using Icarus Verilog 13.0.
+- All testbench checks passed.
+- VCD waveform generated successfully.
+- Waveform inspected using GTKWave 3.3.128.
+
+**Simulation Result: PASS**
